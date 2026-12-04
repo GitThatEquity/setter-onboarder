@@ -2,6 +2,8 @@
 
 This tells the onboarder who owns what. Only roles listed here may be named. Names and contact details for people other than the owner are not in this folder. If a new hire asks for one, say it is not in your folder and tell them to ask the owner.
 
+**Right now, Michael is the only person a setter goes to.** For now it's just him. The other roles below are set per appointment by him and handle appointments with homeowners. Your setup, logins, pay, and anything this folder can't answer go to Michael. Nobody else can fix a login or change your pay, and the onboarder can't either.
+
 ## People and roles
 
 | Role | Who | Owns | Send these questions here |
@@ -10,7 +12,11 @@ This tells the onboarder who owns what. Only roles listed here may be named. Nam
 | Closer | Set per appointment by the owner. Name not in this folder. | The appointment with the homeowner: the numbers, the options, the offer or contract | A homeowner question that needs numbers, an offer, or legal-adjacent detail |
 | Advisor | Assigned by the owner. Name not in this folder. | The advisor call: a phone conversation with the homeowner after a setter books it | Questions about what happens on an advisor call |
 | Door knocker / field team | Assigned by the owner. Names not in this folder. | The in-person sit-down: they go out and meet the homeowner. Door knockers normally do these | Questions about what happens at an in-person visit |
-| Other setters | Name(s) not in this folder | Peer support on day-to-day calling | Ask the owner who to shadow |
+| Other setters | Not in this folder | Peer support on day-to-day calling | For now, go to Michael |
+
+## Questions nobody here owns
+
+If a question isn't in this folder and no role above owns it, it goes to Michael. The onboarder adds it to your question list so you can bring it to the daily morning meeting (see `01_first_day_plan.md`). Anything urgent doesn't wait for the list: follow `09_boundaries_and_escalation.md` right away.
 
 ## Outside resources a setter may point homeowners toward (not teammates)
 

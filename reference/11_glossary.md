@@ -12,7 +12,9 @@
 - **Dead (lead)**: No path forward, not interested, already resolved, wrong property, or asked not to be contacted.
 - **Enrichment**: Adding phone numbers and emails to a lead.
 - **Equity**: What a home is worth minus what is owed on it.
+- **Estate**: Everything a person owned when they died. 32 East doesn't typically deal with estates, so an estate lead goes to Pending for review.
 - **Expired**: A scheduled sale that was stopped.
+- **Foreclosure**: The legal process a lender uses to take a home after missed payments. In Pennsylvania it goes through the court and ends in a sheriff sale (see `04_foreclosure_basics.md`).
 - **Gold / Silver / Bronze / Pending**: Lead priority tiers. See `06_lead_stages_and_tiers.md`.
 - **Hybrid deal**: A mix of approaches in one deal.
 - **JV (joint venture) agreement**: The agreement everyone on a deal signs so they can be paid through title.
@@ -26,6 +28,7 @@
 - **Follow-up (your follow-up)**: Where a lead goes once you have built rapport with the homeowner. It is yours, and other setters should not call it.
 - **Qualify**: Decide whether the homeowner is a fit for an appointment. In the Beginner script, answering 2 of the 3 qualifying questions is enough.
 - **Pre-foreclosure**: The stretch before the home is sold at sheriff sale.
+- **Probate**: The court process for settling a person's property after they die. Our leads are foreclosures and probates. A lead flagged probate still waits in Pending for review before anyone calls it.
 - **Reinstatement**: Catching up what's owed to bring the loan current.
 - **Seller financing**: The seller acts as the lender for the buyer.
 - **Setter**: Calls homeowners and sets appointments for a closer.
@@ -35,3 +38,4 @@
 - **Subject-To**: Taking over the homeowner's existing loan payments.
 - **Surplus funds**: Money left over if a property sells for more than the debt.
 - **Tax sale**: A sale of property for unpaid taxes, different from a mortgage foreclosure.
+- **Trust**: A legal arrangement where one person holds property for someone else. 32 East doesn't typically deal with trusts, so a trust lead goes to Pending for review.

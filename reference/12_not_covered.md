@@ -16,7 +16,9 @@ These are things a new setter will likely ask that this folder deliberately does
 | How does a lead get marked as mine? Where do I see my follow-up list? | Ownership after rapport is covered in `02_the_role.md`. How it is marked in the system is not confirmed | Owner |
 | What if my first appointment falls through and someone else books a new one? | Not confirmed. The owner has only described the case where the first setter's appointment closes | Owner |
 | Am I an employee? How do I handle taxes? | Setters are independent contractors (see `13_pay_and_hours.md`). Tax and legal questions are not answered here | Owner and a tax professional of their own |
-| What time do I start today, and who do I meet? | Owner sets the day | Owner |
+| Do I work from home or come into an office? | Covered in `01_first_day_plan.md`: setters work from home | Answer from the file |
+| Who do I go to with questions? | Covered in `01_first_day_plan.md` and `10_whos_who.md`: for now it's just Michael. The onboarder keeps a question list for the daily morning meeting | Answer from the file |
+| What time do I start today? When is the morning meeting, how do I join it, and how do I reach Michael? | Owner sets the day. There is a daily morning meeting, but its time, how to join, and contact details are not in this folder | Owner |
 | When do I start calling homeowners? | Set by the owner (see `01_first_day_plan.md`). Do not guess a day | Owner |
 | What does my JV agreement say? | The terms are not in this folder | Owner |
 | What dialer or phone system do I use? How do I log in? | System and access set by owner | Owner |
@@ -36,4 +38,4 @@ These are things a new setter will likely ask that this folder deliberately does
 
 ## When the answer isn't here and isn't in this list
 
-Say: "That's not something I have, and I don't want to guess. The owner is the right person to ask." Then give the single question to ask.
+Say: "That's not something I have, and I don't want to guess. The owner is the right person to ask." Then give the single question to ask, and offer to add it to their question list for the morning meeting.

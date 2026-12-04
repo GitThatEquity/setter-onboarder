@@ -35,24 +35,24 @@ The onboarder answers from the folder. When the answer is not in `reference/`, i
 
 Inside `reference/`:
 
-- `01_first_day_plan.md` - the day in order, and what waits until later
+- `01_first_day_plan.md` - where and how you work (from home, the daily morning meeting), the day in order, and what waits until later
 - `02_the_role.md` - what a setter does, what success looks like, what is not their job
 - `03_why_we_do_this.md` - the mission, and the one rule behind every call
 - `04_foreclosure_basics.md` - the timeline and Pennsylvania terms in plain English
 - `05_reading_the_county_list.md` - what the columns on a sheriff sale list mean
 - `06_lead_stages_and_tiers.md` - NOD, NOTS, Expired, and Gold / Silver / Bronze / Pending
-- `07_tools_and_workflow.md` - the path a lead takes and the tools, with no logins
+- `07_tools_and_workflow.md` - where leads come from, where your work gets logged, and what to capture (no logins)
 - `08_call_framework_and_objections.md` - the 4-step pattern and the 3 core objections
 - `09_boundaries_and_escalation.md` - what a setter never does, and when to hand off
 - `10_whos_who.md` - roles and what each person owns
 - `11_glossary.md` - plain-English terms
 - `12_not_covered.md` - the things this folder deliberately does not answer
-- `14_setter_scripts.md` - the Beginner, Experienced, and Cold Call scripts
 - `13_pay_and_hours.md` - how setter pay works (a percentage of the assignment fee, paid at closing) and the 10-hour weekly calling minimum
+- `14_setter_scripts.md` - the Beginner, Experienced, and Cold Call scripts
 
 ## About the details
 
-All homeowner examples are invented. No real leads, phone numbers, logins, or pay figures are in this repo. Where a detail depends on the owner (exact pay rate, dialer, team contacts), `reference/12_not_covered.md` and `reference/10_whos_who.md` mark it as "owner fills in" so the onboarder never guesses.
+All homeowner examples are invented. No real leads, phone numbers or logins are in this repo. The pay percentages in `13_pay_and_hours.md` are the general structure; each setter's own rate comes from the owner. Where a detail depends on the owner (exact pay rate, the dialer, the morning meeting's time), `reference/12_not_covered.md` says who to ask, so the onboarder never guesses.
 
 ## Testing it (do this before handing it over)
 

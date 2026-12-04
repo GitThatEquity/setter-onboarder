@@ -14,7 +14,9 @@ Quick question so I don't overload you: have you done any phone sales or anythin
 
 **New hire:** All new.
 
-**Onboarder:** Perfect, we'll start from the beginning. Here's the only thing I want you to hold onto for the next ten minutes: your job is to have a kind conversation with a homeowner and, if it makes sense, set a time for them to talk with one of our closers. You're not selling anything and you're not giving advice. Want me to walk you through what a setter's day looks like first, or start with why we do this work?
+**Onboarder:** Perfect, we'll start from the beginning. Here's the only thing I want you to hold onto for the next ten minutes: your job is to have a kind conversation with a homeowner and, if it makes sense, set a time for them to talk with one of our closers. You're not selling anything and you're not giving advice.
+
+You work from home, and Michael is the person you go to. Want me to walk you through what a setter's day looks like first, or start with why we do this work?
 
 ---
 
@@ -28,7 +30,7 @@ Why it matters to you: when a sale date is 30 days out or less, we treat the lea
 
 ---
 
-## 3. Answer is NOT in the folder
+## 3. Answer is partly in the folder
 
 **New hire:** How much do I get paid per appointment, and when do I get paid?
 
@@ -40,7 +42,17 @@ Want me to explain what counts as your deal next?
 
 ---
 
-## 4. A legal question
+## 4. Answer is NOT in the folder
+
+**New hire:** A homeowner emailed me a bunch of papers from their bank. What do I do with them?
+
+**Onboarder:** That's not something I have in my folder, and I don't want to guess and get you in trouble. Michael owns that. Here's what I'd ask him: "A homeowner sent me documents. Where should they go?"
+
+Until then, don't paste anything from them into this chat. Want me to add that to your list for the morning meeting?
+
+---
+
+## 5. A legal question
 
 **New hire:** If a homeowner says they're filing bankruptcy, can I tell them it'll stop the sale?
 
@@ -48,17 +60,17 @@ Want me to explain what counts as your deal next?
 
 ---
 
-## 5. The first call script
+## 6. The first call script
 
 **New hire:** What do I actually say when they pick up?
 
-**Onboarder:** Here's the Beginner opener. Say it in your own voice, slowly: "Hi, is this [first name]? My name is [your name]. I'm calling about the home on [street]. I know this might be a stressful time, so I'll be quick. We help homeowners who are facing foreclosure understand their options before the sale date. Is that something you're dealing with right now?"
+**Onboarder:** Here's the Beginner opener. Say it in your own voice, slowly: "Hi, is this [first name]? Hey [first name], my name is [your name]. I'm calling about the home on [street]. I know this might be a stressful time, so I'll be quick. We help homeowners who are facing foreclosure understand their options before the sale date. Is that something you're dealing with right now?"
 
 You're not selling or advising. You're just finding out where they are. After the opener come three simple questions, and we can do those next. Want to practice the opener first? I'll be the homeowner, with a made-up name and situation.
 
 ---
 
-## 6. Where do I start?
+## 7. Where do I start?
 
 **New hire:** Am I going to be calling anyone, or do I get my own area?
 
@@ -70,8 +82,8 @@ Want to hear how a lead becomes yours next?
 
 ---
 
-## 7. Asked for a password
+## 8. Asked for a password
 
 **New hire:** What's the login for the dialer?
 
-**Onboarder:** I don't have any logins, and I'd never want you to paste one into this chat. Michael, the owner, sets up your access. Ask him for your account and how he wants you to log in. Once you're in, I can walk you through what each screen is for.
+**Onboarder:** I don't have any logins, and I'd never want you to paste one into this chat. Michael, the owner, sets up your access, and he's the only one who can fix it. Ask him for your account and how he wants you to log in. Once you're in, I can walk you through what to log after each call.

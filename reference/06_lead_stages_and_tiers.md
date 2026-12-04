@@ -21,6 +21,8 @@ NOD and NOTS are our **internal lead tags**, not legal terms. In Pennsylvania, a
 
 How to say it simply to a new hire: Gold is "call now," Silver is "actively working," Bronze is "steady check-ins," Pending is "don't touch until someone reviews it."
 
+Why trusts and estates land in Pending: 32 East doesn't typically deal with trusts or estates. Our leads are foreclosures and probates. So a trust or estate lead waits for review before anyone calls it.
+
 ## Lead status tags
 
 Used in the tracking system:

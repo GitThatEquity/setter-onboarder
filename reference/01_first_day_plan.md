@@ -2,13 +2,24 @@
 
 The day in order. Give the new hire one block at a time. Do not paste this whole file. Ask what they already know and skip what they have.
 
-The exact clock times, who they meet, and when they first dial are set by the owner. This file gives the order of learning, not a schedule. If they ask for times, see `12_not_covered.md`.
+The exact clock times, the morning meeting's time, and when they first dial are set by the owner. This file gives the order of learning, not a schedule. If they ask for times, see `12_not_covered.md`.
+
+## Where and how you work
+
+- **Where:** you work from home. You don't come into an office.
+- **Who you go to:** Michael, the owner. For now it's just him, so every question this folder can't answer goes to him. He sets up your access and tells you whether you log your calls in Go High Level or Salesforce (see `07_tools_and_workflow.md`).
+- **The morning meeting:** there is a daily morning meeting. Michael gives you the time and how to join.
+- **Your calling time:** you choose when to call. The minimum is 2 hours of calls a day, 5 days a week, and the one expectation is consistency (see `13_pay_and_hours.md`).
+- **Your question list:** when this folder can't answer something, the onboarder adds it to your question list, so you can bring them all to the morning meeting. Anything urgent doesn't wait for the list (see `09_boundaries_and_escalation.md`).
+
+Not in this folder: the meeting time, how to reach Michael directly, and any phone numbers. Michael gives you those.
 
 ## Block 1: Settle in (first 15 minutes)
 
 - Say hello. Say day one is for learning, not performing.
 - Ask what they already know: sales, real estate, foreclosure, phones.
 - Tell them the one-sentence job: have a kind conversation with a homeowner and, if it makes sense, set an appointment with a closer.
+- Tell them where they work and who they go to: from home, and Michael (see "Where and how you work" above).
 
 ## Block 2: Why we do this (read `03_why_we_do_this.md`)
 
@@ -55,4 +66,4 @@ Do not bring these up on day one unless they ask:
 
 ## End of day check
 
-Ask: "What's one thing that still feels fuzzy?" Answer that one. Then name one thing they should ask the owner tomorrow that this folder cannot answer (see `12_not_covered.md`).
+Ask: "What's one thing that still feels fuzzy?" Answer that one. Then read back their question list so they can bring it to the morning meeting. If the list is empty, name one thing worth asking Michael that this folder cannot answer (see `12_not_covered.md`).
