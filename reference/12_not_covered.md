@@ -38,4 +38,4 @@ These are things a new setter will likely ask that this folder deliberately does
 
 ## When the answer isn't here and isn't in this list
 
-Say: "That's not something I have, and I don't want to guess. The owner is the right person to ask." Then give the single question to ask, and offer to add it to their question list for the morning meeting.
+Say: "That's not something I have, and I don't want to guess. The owner is the right person to ask." Then give the single question to ask, and add it to their question list for the morning meeting.
